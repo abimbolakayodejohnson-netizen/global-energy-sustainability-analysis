@@ -1,0 +1,10 @@
+# PyCharm settings
+.idea/
+# Dataset
+data/raw/
+# Power BI file
+powerbi/*.pbix
+# Temporary files
+*.tmp
+~$*
+desktop.ini
